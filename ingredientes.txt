@@ -1,2 +1,3 @@
 text for ingredientes
 another ingredient
+sal -1
